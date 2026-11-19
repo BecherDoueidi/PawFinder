@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Contact — PawFinder Sharjah</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="wrap">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="PawFinder logo" width="50" height="50">
+                <span class="logo-title">Paw<span class="accent">Finder</span></span>
+                <span class="logo-subtitle">Lost &amp; Found Pets &middot; Sharjah</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="lost.html">Pets &#9662;</a>
+                        <ul>
+                            <li><a href="lost.html">Lost Pets</a></li>
+                            <li><a href="found.html">Found Pets</a></li>
+                            <li><a href="report.html">Report a Pet</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="tips.html">Pet Tips</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="report.html" class="nav-btn">Report a Pet</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-banner contact-banner">
+            <div class="wrap">
+                <h1>Contact Us</h1>
+                <p>Questions, ideas or a reunion story to share? We would love to hear from you.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap form-layout">
+
+                <form id="contact-form" class="pet-form" action="#" method="post" onsubmit="return validateContact()">
+                    <h3 class="form-heading">Send us a message</h3>
+
+                    <label for="cname">Full name <span class="required">*</span></label>
+                    <input type="text" id="cname" name="cname" placeholder="Your full name" autocomplete="on" required>
+
+                    <label for="cemail">Email address <span class="required">*</span></label>
+                    <input type="email" id="cemail" name="cemail" placeholder="name@example.com" autocomplete="on" required>
+
+                    <label for="subject">Subject</label>
+                    <select id="subject" name="subject">
+                        <option value="question">General question</option>
+                        <option value="report">Help with a report</option>
+                        <option value="story">Share a reunion story</option>
+                        <option value="volunteer">Become a volunteer</option>
+                    </select>
+
+                    <label for="cmessage">Message <span class="small-text">(max 250 characters)</span> <span class="required">*</span></label>
+                    <textarea id="cmessage" name="cmessage" rows="6" cols="50" placeholder="Type your message here..." oninput="countCharacters('cmessage', 'msg-counter', 250)" required></textarea>
+                    <p class="counter-line"><span id="msg-counter">0/250</span></p>
+
+                    <p class="form-buttons">
+                        <input type="submit" value="Send Message" class="btn btn-orange">
+                    </p>
+
+                    <div id="contact-result"></div>
+                </form>
+
+                <aside class="form-aside">
+                    <h3>&#128205; Find us</h3>
+                    <address>
+                        PawFinder Team<br>
+                        College of Computing and Informatics<br>
+                        University of Sharjah<br>
+                        University City, Sharjah, UAE
+                    </address>
+                    <p>&#9993; <a href="mailto:pawfinder.sharjah@example.com">pawfinder.sharjah@example.com</a></p>
+                    <figure>
+                        <img src="images/sharjah.jpg" alt="Sharjah waterfront skyline" width="300" height="150">
+                        <figcaption>Serving every area of Sharjah.</figcaption>
+                    </figure>
+                </aside>
+
+            </div>
+        </section>
+
+        <section class="section light-section">
+            <div class="wrap">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <dl class="faq">
+                    <dt>Is PawFinder free?</dt>
+                    <dd>Yes. Reporting and searching are completely free.</dd>
+                    <dt>How long does a report stay on the site?</dt>
+                    <dd>Reports stay until the pet is home. Please tell us when your pet is found so we can remove it.</dd>
+                    <dt>Can I report a pet outside Sharjah?</dt>
+                    <dd>PawFinder is made for Sharjah, but you can still report pets found close to the border with other emirates.</dd>
+                    <dt>What should I do if someone asks me for money?</dt>
+                    <dd>Never send money before you see the pet. Read our <a href="tips.html#found-pet">safety tips</a>.</dd>
+                </dl>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <div class="footer-about">
+                <span class="logo-title">Paw<span class="accent">Finder</span></span>
+                <p>Helping lost pets in Sharjah find their way home since 2026.</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lost.html">Lost Pets</a></li>
+                <li><a href="found.html">Found Pets</a></li>
+                <li><a href="report.html">Report a Pet</a></li>
+                <li><a href="tips.html">Pet Tips</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li class="last"><a href="contact.html">Contact</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 PawFinder Sharjah. Made with &#10084; for every pet.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>PawFinder Sharjah — Lost &amp; Found Pets</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="wrap">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="PawFinder logo" width="50" height="50">
+                <span class="logo-title">Paw<span class="accent">Finder</span></span>
+                <span class="logo-subtitle">Lost &amp; Found Pets &middot; Sharjah</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li class="dropdown">
+                        <a href="lost.html">Pets &#9662;</a>
+                        <ul>
+                            <li><a href="lost.html">Lost Pets</a></li>
+                            <li><a href="found.html">Found Pets</a></li>
+                            <li><a href="report.html">Report a Pet</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="tips.html">Pet Tips</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="report.html" class="nav-btn">Report a Pet</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="hero">
+            <div class="wrap">
+                <div class="hero-box">
+                    <p class="greeting"><script>writeGreeting();</script></p>
+                    <h1>Lost a pet in Sharjah?<br><span class="accent">Let's bring them home.</span></h1>
+                    <p>PawFinder connects pet owners with the kind people who find them. Report a lost or found pet in minutes and search every report across Sharjah.</p>
+                    <a href="report.html" class="btn btn-orange">I Lost a Pet</a>
+                    <a href="report.html" class="btn btn-light">I Found a Pet</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap">
+                <h2 class="section-title">How PawFinder Works</h2>
+                <p class="section-intro">Three simple steps that help lost pets find their way back.</p>
+                <ol class="steps">
+                    <li class="step step-1">
+                        <span class="step-number">1</span>
+                        <h3>Report</h3>
+                        <p>Fill in the report form with a description of the pet, the area and the date your pet went missing or was found.</p>
+                    </li>
+                    <li class="step step-2">
+                        <span class="step-number">2</span>
+                        <h3>Search</h3>
+                        <p>Browse the <a href="lost.html">lost pets</a> and <a href="found.html">found pets</a> lists. We also show possible matches right after you report.</p>
+                    </li>
+                    <li class="step step-3">
+                        <span class="step-number">3</span>
+                        <h3>Reunite</h3>
+                        <p>Call or email the person who posted the report and arrange a safe meeting to bring the pet home.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section class="section light-section">
+            <div class="wrap">
+                <h2 class="section-title">Recently Reported</h2>
+                <a href="lost.html" class="see-all">See all reports &rarr;</a>
+                <div class="grid grid-1row">
+                    <article class="pet-card pos-1">
+                        <span class="badge badge-lost">Lost</span>
+                        <img src="images/pets/snowy.jpg" alt="Snowy, a white and brown rabbit">
+                        <h3>Snowy</h3>
+                        <p class="pet-info">&#128007; Rabbit &nbsp;&middot;&nbsp; &#128205; University City</p>
+                        <p class="pet-info">&#128197; Lost on 16 Nov 2026</p>
+                        <p>White and brown rabbit, very gentle. Escaped from the garden.</p>
+                        <a href="lost.html#snowy" class="card-link">View details &rarr;</a>
+                    </article>
+                    <article class="pet-card pos-2">
+                        <span class="badge badge-found">Found</span>
+                        <img src="images/pets/found-budgie.jpg" alt="A blue budgie">
+                        <h3>Blue Budgie</h3>
+                        <p class="pet-info">&#128038; Bird &nbsp;&middot;&nbsp; &#128205; Al Rahmaniya</p>
+                        <p class="pet-info">&#128197; Found on 16 Nov 2026</p>
+                        <p>Blue budgie landed on our balcony. Tame and sits on fingers.</p>
+                        <a href="found.html#budgie" class="card-link">View details &rarr;</a>
+                    </article>
+                    <article class="pet-card pos-3">
+                        <span class="badge badge-lost">Lost</span>
+                        <img src="images/pets/kiwi.jpg" alt="Kiwi, a green parrot">
+                        <h3>Kiwi</h3>
+                        <p class="pet-info">&#128038; Bird &nbsp;&middot;&nbsp; &#128205; Al Khan</p>
+                        <p class="pet-info">&#128197; Lost on 15 Nov 2026</p>
+                        <p>Green parrot with a yellow face. Can say &quot;Hello Kiwi&quot;.</p>
+                        <a href="lost.html#kiwi" class="card-link">View details &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap split">
+                <div class="split-left">
+                    <h2 class="section-title">Pet of the Day</h2>
+                    <p class="section-intro">Every visit shows a different pet that is still waiting to go home.</p>
+                    <script>writePetOfTheDay();</script>
+                </div>
+                <div class="split-right">
+                    <h2 class="section-title">Happy Reunions</h2>
+                    <p class="section-intro">Every report shared brings a pet one step closer to home.</p>
+                    <video controls width="520" height="292" poster="images/banner.jpg">
+                        <source src="media/dogs-playing.mp4" type="video/mp4">
+                        Your browser does not support the video element.
+                    </video>
+                </div>
+            </div>
+        </section>
+
+        <section class="section light-section">
+            <div class="wrap">
+                <h2 class="section-title">Reports Across Sharjah</h2>
+                <p class="section-intro">Number of open reports in each area this month.</p>
+                <script>writeAreaTable();</script>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <div class="footer-about">
+                <span class="logo-title">Paw<span class="accent">Finder</span></span>
+                <p>Helping lost pets in Sharjah find their way home since 2026.</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lost.html">Lost Pets</a></li>
+                <li><a href="found.html">Found Pets</a></li>
+                <li><a href="report.html">Report a Pet</a></li>
+                <li><a href="tips.html">Pet Tips</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li class="last"><a href="contact.html">Contact</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 PawFinder Sharjah. Made with &#10084; for every pet.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

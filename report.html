@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Report a Pet — PawFinder Sharjah</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="js/script.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="wrap">
+            <a href="index.html" class="logo">
+                <img src="images/logo.svg" alt="PawFinder logo" width="50" height="50">
+                <span class="logo-title">Paw<span class="accent">Finder</span></span>
+                <span class="logo-subtitle">Lost &amp; Found Pets &middot; Sharjah</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown">
+                        <a href="lost.html">Pets &#9662;</a>
+                        <ul>
+                            <li><a href="lost.html">Lost Pets</a></li>
+                            <li><a href="found.html">Found Pets</a></li>
+                            <li><a href="report.html">Report a Pet</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="tips.html">Pet Tips</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="report.html" class="nav-btn active-btn">Report a Pet</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="page-banner report-banner">
+            <div class="wrap">
+                <h1>Report a Pet</h1>
+                <p>Tell us about the pet you lost or found. Fields marked with <span class="required">*</span> are required.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="wrap form-layout">
+
+                <form id="report-form" class="pet-form" action="#" method="post" onsubmit="return validateReport()">
+                    <input type="hidden" name="source" value="report-page">
+
+                    <h3 class="form-heading">1. Report type</h3>
+                    <p class="radio-group">
+                        <input type="radio" id="type-lost" name="reporttype" value="lost" checked>
+                        <label for="type-lost">I lost a pet</label>
+                        <input type="radio" id="type-found" name="reporttype" value="found">
+                        <label for="type-found">I found a pet</label>
+                    </p>
+
+                    <h3 class="form-heading">2. About the pet</h3>
+                    <label for="petname">Pet name <span class="small-text">(if known)</span></label>
+                    <input type="text" id="petname" name="petname" placeholder="e.g. Luna" maxlength="30" autofocus>
+
+                    <label for="pettype">Type of pet <span class="required">*</span></label>
+                    <select id="pettype" name="pettype" required>
+                        <option value="">Choose a type</option>
+                        <option value="Cat">Cat</option>
+                        <option value="Dog">Dog</option>
+                        <option value="Bird">Bird</option>
+                        <option value="Rabbit">Rabbit</option>
+                        <option value="Other">Other</option>
+                    </select>
+
+                    <label for="breed">Breed</label>
+                    <input type="text" id="breed" name="breed" list="breeds" placeholder="Start typing a breed">
+                    <datalist id="breeds">
+                        <option value="Persian">
+                        <option value="Siamese">
+                        <option value="British Shorthair">
+                        <option value="Golden Retriever">
+                        <option value="German Shepherd">
+                        <option value="Husky">
+                        <option value="Saluki">
+                        <option value="Beagle">
+                        <option value="Budgie">
+                        <option value="African Grey Parrot">
+                    </datalist>
+
+                    <label for="petcolor">Main colour</label>
+                    <input type="color" id="petcolor" name="petcolor" value="#c8843a">
+
+                    <label for="petage">Age in years</label>
+                    <input type="number" id="petage" name="petage" min="0" max="25" step="1" value="1">
+
+                    <p class="checkbox-group">
+                        <input type="checkbox" id="collar" name="features" value="collar">
+                        <label for="collar">Wearing a collar</label>
+                        <input type="checkbox" id="microchip" name="features" value="microchip">
+                        <label for="microchip">Microchipped</label>
+                    </p>
+
+                    <h3 class="form-heading">3. When and where</h3>
+                    <label for="petdate">Date lost or found <span class="required">*</span></label>
+                    <input type="date" id="petdate" name="petdate" required>
+
+                    <label for="pettime">Approximate time</label>
+                    <input type="time" id="pettime" name="pettime">
+
+                    <label for="area">Area in Sharjah <span class="required">*</span></label>
+                    <input type="text" id="area" name="area" list="areas" placeholder="Start typing an area" required>
+                    <datalist id="areas">
+                        <option value="Al Majaz">
+                        <option value="Al Nahda">
+                        <option value="Muwaileh">
+                        <option value="Al Khan">
+                        <option value="Al Qasimia">
+                        <option value="University City">
+                        <option value="Al Taawun">
+                        <option value="Al Rahmaniya">
+                    </datalist>
+
+                    <label for="description">Description <span class="small-text">(20 to 300 characters)</span> <span class="required">*</span></label>
+                    <textarea id="description" name="description" rows="5" cols="50" placeholder="Colour, size, special marks, behaviour..." oninput="countCharacters('description', 'desc-counter', 300)" required></textarea>
+                    <p class="counter-line"><span id="desc-counter">0/300</span></p>
+
+                    <h3 class="form-heading">4. Your contact details</h3>
+                    <label for="ownername">Your name <span class="required">*</span></label>
+                    <input type="text" id="ownername" name="ownername" placeholder="Full name" autocomplete="on" required>
+
+                    <label for="phone">Mobile number <span class="required">*</span></label>
+                    <input type="tel" id="phone" name="phone" placeholder="05XXXXXXXX" pattern="05[0-9]{8}" title="10 digits starting with 05" required>
+
+                    <label for="email">Email address</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" autocomplete="on">
+
+                    <p class="form-buttons">
+                        <input type="submit" value="Submit Report" class="btn btn-orange">
+                        <input type="reset" value="Clear Form" class="btn btn-light" onclick="clearResult()">
+                    </p>
+
+                    <div id="report-result"></div>
+                </form>
+
+                <aside class="form-aside">
+                    <h3>&#128161; Tips for a good report</h3>
+                    <ul>
+                        <li>Describe <strong>special marks</strong> such as scars, spots or a bent ear.</li>
+                        <li>Mention the <strong>collar colour</strong> and any tag.</li>
+                        <li>Give the <strong>nearest landmark</strong> to where the pet was last seen.</li>
+                        <li>Use a mobile number you <strong>answer quickly</strong>.</li>
+                    </ul>
+                    <p class="aside-note">After you submit a lost pet report, PawFinder shows you the <strong>found pets that may match</strong> it.</p>
+                    <img src="images/pets/found-calico.jpg" alt="A calico cat waiting for its owner" width="300" height="225">
+                </aside>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <div class="footer-about">
+                <span class="logo-title">Paw<span class="accent">Finder</span></span>
+                <p>Helping lost pets in Sharjah find their way home since 2026.</p>
+            </div>
+            <ul class="footer-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lost.html">Lost Pets</a></li>
+                <li><a href="found.html">Found Pets</a></li>
+                <li><a href="report.html">Report a Pet</a></li>
+                <li><a href="tips.html">Pet Tips</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li class="last"><a href="contact.html">Contact</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 PawFinder Sharjah. Made with &#10084; for every pet.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
