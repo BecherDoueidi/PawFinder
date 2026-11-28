@@ -121,7 +121,7 @@
                     </datalist>
 
                     <label for="description">Description <span class="small-text">(20 to 300 characters)</span> <span class="required">*</span></label>
-                    <textarea id="description" name="description" rows="5" cols="50" placeholder="Colour, size, special marks, behaviour..." oninput="countCharacters('description', 'desc-counter', 300)" required></textarea>
+                    <textarea id="description" name="description" rows="5" cols="50" placeholder="Colour, size, special marks, behaviour..." onkeyup="countCharacters('description', 'desc-counter', 300)" required></textarea>
                     <p class="counter-line"><span id="desc-counter">0/300</span></p>
 
                     <h3 class="form-heading">4. Your contact details</h3>

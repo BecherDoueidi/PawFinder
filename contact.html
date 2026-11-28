@@ -65,7 +65,7 @@
                     </select>
 
                     <label for="cmessage">Message <span class="small-text">(max 250 characters)</span> <span class="required">*</span></label>
-                    <textarea id="cmessage" name="cmessage" rows="6" cols="50" placeholder="Type your message here..." oninput="countCharacters('cmessage', 'msg-counter', 250)" required></textarea>
+                    <textarea id="cmessage" name="cmessage" rows="6" cols="50" placeholder="Type your message here..." onkeyup="countCharacters('cmessage', 'msg-counter', 250)" required></textarea>
                     <p class="counter-line"><span id="msg-counter">0/250</span></p>
 
                     <p class="form-buttons">
